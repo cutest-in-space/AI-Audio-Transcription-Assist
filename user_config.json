@@ -1,0 +1,10 @@
+{
+  "audio_bitrate": "24k",
+  "audio_format": "wav",
+  "enable_parallel": true,
+  "max_chunk_duration_s": 180,
+  "max_workers": 2,
+  "min_silence_duration_ms": 500,
+  "target_channels": 1,
+  "target_sr": 16000
+}

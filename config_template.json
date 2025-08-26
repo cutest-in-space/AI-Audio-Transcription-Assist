@@ -1,0 +1,11 @@
+{
+  "target_sr": 16000,
+  "target_channels": 1,
+  "audio_format": "wav",
+  "audio_bitrate": "24k",
+  "audio_gain_db": 0.0,
+  "max_chunk_duration_s": 180,
+  "min_silence_duration_ms": 1000,
+  "enable_parallel": true,
+  "max_workers": 4
+}

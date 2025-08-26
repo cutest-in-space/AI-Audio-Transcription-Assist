@@ -1,0 +1,9 @@
+# 后端API依赖
+flask>=2.3.0
+flask-cors>=4.0.0
+werkzeug>=2.3.0
+
+# 原有工具依赖
+pydub>=0.25.1
+faster-whisper>=0.10.0
+tqdm>=4.65.0

@@ -1,0 +1,97 @@
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 分发/打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 环境变量
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 音频处理临时文件
+chunks/temp_*
+temp_audio_chunks_*/
+*.log
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# 上传文件目录（保留结构但忽略实际文件）
+uploads/*.wav
+uploads/*.mp3
+uploads/*.m4a
+uploads/*.flac
+uploads/*.ogg
+uploads/*.MP3
+uploads/*.WAV
+uploads/*.M4A
+uploads/*.FLAC
+uploads/*.OGG
+
+# 诊断和测试文件
+diagnostic_report.json
+diagnose_*.py
+test_*_fix.py
+test_error_handling.py
+test_hydration_fix.py
+
+# 临时文档
+*错误解决方案.md
+DEBUG_REPORT.md
+TYPE_CHECK_FIXES.md
+FRONTEND_README.md
+IMPROVEMENTS.md
+
+# Node.js 依赖（前端）
+audio-processor-frontend/node_modules/
+audio-processor-frontend/.next/
+audio-processor-frontend/out/
+audio-processor-frontend/.env
+audio-processor-frontend/.env.local
+audio-processor-frontend/.env.development.local
+audio-processor-frontend/.env.test.local
+audio-processor-frontend/.env.production.local
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
